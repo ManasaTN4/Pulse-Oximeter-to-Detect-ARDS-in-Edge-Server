@@ -1,0 +1,6 @@
+{
+  "name": "ARDS Edge Oximetry Simulator",
+  "description": "Interactive biomedical edge-computing simulation for pulse oximetry SpO2/FiO2 ratio screening and ARDS oxygenation classification.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
